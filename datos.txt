@@ -1,0 +1,7 @@
+Nombre: [Torres Garcia Alan Santiago]
+Grupo: [5EM]
+Especialidad: [Programacion]
+Escuela: CETis No. 58
+
+Importancia de GitHub:
+GitHub es fundamental para el desarrollo de software porque permite almacenar proyectos de forma segura en la nube, mantener un control de versiones para recuperar cambios anteriores y colaborar en equipo de manera ordenada sin sobrescribir el trabajo de otros.
